@@ -1,12 +1,12 @@
 # Negative Review Scripts
 
-How to respond to bad reviews publicly and follow up privately — in a way that protects your reputation and sometimes saves the relationship.
+How to respond to bad reviews publicly and follow up privately, in a way that protects your reputation and sometimes saves the relationship.
 
 ---
 
 ## Before you write anything
 
-A negative review feels personal. It usually isn't. And how you respond matters far more than most business owners realize — not just to the person who left the review, but to everyone who reads it afterward.
+A negative review feels personal. It usually isn't. And how you respond matters far more than most business owners realize, not just to the person who left the review, but to everyone who reads it afterward.
 
 A few things to settle before you respond:
 
@@ -29,7 +29,7 @@ Best for: reviews where the client had a legitimate experience, even if the revi
 ```
 A client left a [X-star] review that says: "[paste the review]"
 
-There is some truth to their complaint — [briefly describe what happened]. Write a professional public response that:
+There is some truth to their complaint: [briefly describe what happened]. Write a professional public response that:
 - Acknowledges the experience without being defensive
 - Takes appropriate responsibility without over-apologizing
 - Mentions what has been or will be done to address it
@@ -45,7 +45,7 @@ My business name is [your business name].
 
 Thank you for taking the time to share this. [One sentence acknowledging the specific experience they described, without repeating the complaint in full.]
 
-[One to two sentences on what happened from your side and what you've done or will do to address it — factual, not defensive.]
+[One to two sentences on what happened from your side and what you've done or will do to address it, factual, not defensive.]
 
 I'd welcome the chance to talk about this directly. Please reach out at [email or phone] so we can make it right.
 
@@ -81,7 +81,7 @@ My business name is [your business name].
 
 Thank you for the feedback. I take all reviews seriously and want to make sure I understand what happened.
 
-Based on our records, [one brief, factual, non-confrontational sentence that introduces the accurate version of events — e.g., "the project was completed on the agreed date" or "we did not receive a request for this service"].
+Based on our records, [one brief, factual, non-confrontational sentence that introduces the accurate version of events: e.g., "the project was completed on the agreed date" or "we did not receive a request for this service"].
 
 I'd like to connect directly to sort this out. Please reach out at [email or phone].
 
@@ -97,7 +97,7 @@ Best for: reviews with low star ratings but little specific information to respo
 **AI prompt:**
 
 ```
-A client left a [X-star] review that says: "[paste the review — likely something vague like 'not happy with the service' or 'wouldn't recommend']"
+A client left a [X-star] review that says: "[paste the review, likely something vague like 'not happy with the service' or 'wouldn't recommend']"
 
 There's not much detail to work with. Write a public response that:
 - Takes the feedback seriously without making assumptions about what happened
@@ -114,7 +114,7 @@ My business name is [your business name].
 
 I'm sorry to hear your experience didn't meet your expectations. I'd genuinely like to understand what happened so I can make it right.
 
-Please reach out directly at [email or phone] — I'm committed to addressing this and would appreciate the chance to connect.
+Please reach out directly at [email or phone]. I'm committed to addressing this and would appreciate the chance to connect.
 
 [Your Name]
 [Your Business]
@@ -123,7 +123,7 @@ Please reach out directly at [email or phone] — I'm committed to addressing th
 
 ## Private follow-up: After your public response
 
-Once you've responded publicly, follow up privately — especially if the complaint had any merit. This step is optional but separates businesses that genuinely care from those that just manage appearances.
+Once you've responded publicly, follow up privately, especially if the complaint had any merit. This step is optional but separates businesses that genuinely care from those that just manage appearances.
 
 **AI prompt:**
 
@@ -132,7 +132,7 @@ I just responded publicly to a negative review from [client name/description]. I
 
 Write a private message or email that:
 - Opens by acknowledging they left the review and that I take it seriously
-- Is direct about what I'd like to do (have a call, offer a refund, explain what happened — use whichever applies)
+- Is direct about what I'd like to do (have a call, offer a refund, explain what happened: use whichever applies)
 - Doesn't sound like a damage-control template
 - Is under 150 words
 
@@ -147,11 +147,11 @@ Hi [Client Name],
 
 I saw your review and wanted to follow up privately.
 
-[One sentence acknowledging their experience genuinely — not defensively.]
+[One sentence acknowledging their experience genuinely, not defensively.]
 
 I'd like to [specific action: talk through what happened / offer a resolution / make this right in a concrete way]. If you're open to it, [specific next step: a 15-minute call / a reply to this email].
 
-This matters to me — not just because of the review, but because I care about how clients experience working with me.
+This matters to me, not just because of the review, but because I care about how clients experience working with me.
 
 [Your Name]
 [Contact Info]
@@ -167,7 +167,7 @@ Some reviews violate platform policies and can be flagged for removal. This appl
 - Includes personal attacks, hate speech, or threats
 - Was left by a competitor
 
-To flag a review on Google: click the three dots next to the review and select "Flag as inappropriate." The platform reviews the request — it's not guaranteed, but worth doing when the review clearly violates policy.
+To flag a review on Google: click the three dots next to the review and select "Flag as inappropriate." The platform reviews the request: it's not guaranteed, but worth doing when the review clearly violates policy.
 
 Don't stop responding publicly while waiting for a removal decision. The flag may take weeks, and potential clients are reading the review in the meantime.
 
@@ -176,12 +176,12 @@ Don't stop responding publicly while waiting for a removal decision. The flag ma
 ## What not to do
 
 - Don't respond the same day you receive the review if you're still upset
-- Don't write more than 150 words in a public response — length reads as defensiveness
+- Don't write more than 150 words in a public response: length reads as defensiveness
 - Don't threaten legal action publicly
 - Don't ask friends or family to leave positive reviews to "balance" a negative one (this violates most platform terms)
-- Don't ignore reviews, positive or negative — your response pattern is part of your brand
+- Don't ignore reviews, positive or negative: your response pattern is part of your brand
 
 ---
 
-*Part of the [Pro-How Difficult Conversations Scripts](https://pro-how.com)*
+*Part of the [Pro-How AI Difficult Conversations Scripts](https://pro-how.com)*
 *Learn more about AI-assisted business systems at [pro-how.com](https://pro-how.com)*

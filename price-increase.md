@@ -1,6 +1,6 @@
 # Price Increase Scripts
 
-How to raise your rates with existing clients — clearly, confidently, and without making it weird.
+How to raise your rates with existing clients: clearly, confidently, and without making it weird.
 
 ---
 
@@ -20,7 +20,7 @@ Thirty days minimum. Sixty is better for long-term clients. Springing a rate inc
 Acknowledging that change takes adjustment is fine. Apologizing for running a sustainable business is not. The script should be matter-of-fact, not apologetic.
 
 **Tell them what stays the same.**
-The work quality, the relationship, your commitment to their outcomes — none of that changes. Say so.
+The work quality, the relationship, your commitment to their outcomes: none of that changes. Say so.
 
 ---
 
@@ -46,7 +46,7 @@ My name is [your name], my business is [your business name]. Under 200 words.
 
 **Template:**
 
-Subject: Update to my rates — effective [date]
+Subject: Update to my rates, effective [date]
 
 Hi [Client Name],
 
@@ -54,7 +54,7 @@ I'm writing to let you know that my rates will be increasing to [new rate] effec
 
 [One to two sentences on the reason, kept brief and direct. Example: "This reflects the increased cost of running my business well and brings my pricing in line with the scope and quality of work I deliver."]
 
-Everything else stays the same: [one sentence affirming what continues unchanged — the relationship, the work quality, your availability, whatever is most relevant].
+Everything else stays the same: [one sentence affirming what continues unchanged: the relationship, the work quality, your availability, whatever is most relevant].
 
 Your current rate applies to any work completed before [date]. After that, the new rate takes effect for all ongoing and new work.
 
@@ -87,7 +87,7 @@ Under 220 words. No corporate filler language.
 
 **Template:**
 
-Subject: A note about my rates — and what it means for us
+Subject: A note about my rates, and what it means for us
 
 Hi [Client Name],
 
@@ -97,7 +97,7 @@ Starting [date], my rate will be moving to [new rate].
 
 [One to two sentences on the reason, honest and brief.]
 
-What doesn't change: [affirm the relationship, the quality of work, your availability — one sentence].
+What doesn't change: [affirm the relationship, the quality of work, your availability: one sentence].
 
 If your budget makes this a difficult adjustment, I'd rather have that conversation directly than lose the working relationship. Reply here or let's get on a call.
 
@@ -116,7 +116,7 @@ Best for: your highest-value clients or relationships where email feels too impe
 
 2. **State the change directly.** "I'm raising my rates, effective [date]. The new rate will be [amount]."
 
-3. **Give a brief reason.** "This reflects [reason — one sentence]."
+3. **Give a brief reason.** "This reflects [reason: one sentence]."
 
 4. **Affirm what stays the same.** "Nothing changes about how we work together or what I bring to this."
 
@@ -150,5 +150,5 @@ What not to say: "I'm so sorry, let me think about whether I can work something 
 
 ---
 
-*Part of the [Pro-How Difficult Conversations Scripts](https://pro-how.com)*
+*Part of the [Pro-How AI Difficult Conversations Scripts](https://pro-how.com)*
 *Learn more about AI-assisted business systems at [pro-how.com](https://pro-how.com)*

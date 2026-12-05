@@ -1,6 +1,6 @@
 # Scope Creep Scripts
 
-How to address work that's gone beyond what was agreed — before the resentment sets in and the relationship pays for it.
+How to address work that's gone beyond what was agreed, before the resentment sets in and the relationship pays for it.
 
 ---
 
@@ -14,7 +14,7 @@ A few things to settle before you write anything:
 
 **Identify the specific drift.** "They keep adding stuff" is not specific enough. List the concrete additions or changes that fall outside the original agreement. You need to be able to point to something.
 
-**Check your own agreement.** Was the original scope clear? If it was vague, some responsibility for the drift belongs to the proposal, not the client. Acknowledge that if it's true — it builds trust and takes the edge off.
+**Check your own agreement.** Was the original scope clear? If it was vague, some responsibility for the drift belongs to the proposal, not the client. Acknowledge that if it's true. It builds trust and takes the edge off.
 
 **Address it early.** One extra request is easy to address. Six months of extra requests is a harder conversation. The sooner you name it, the easier it is for everyone.
 
@@ -46,7 +46,7 @@ Hi [Client Name],
 
 Thanks for sending this over. [One sentence acknowledging the request genuinely.]
 
-I want to flag that this falls outside the scope of what we originally agreed on — which covered [brief description]. That's not a problem, just something to address before I move forward.
+I want to flag that this falls outside the scope of what we originally agreed on: which covered [brief description]. That's not a problem, just something to address before I move forward.
 
 A couple of options:
 
@@ -86,7 +86,7 @@ Hi [Client Name],
 
 I want to take a moment to make sure we're aligned before moving into the next phase.
 
-The original scope of our work together covered [original scope, brief]. Since then, we've also taken on [list additions, factually and specifically]. I've been glad to help with these — and I want to keep delivering well — but I haven't adjusted the project accordingly, and that's something I need to correct.
+The original scope of our work together covered [original scope, brief]. Since then, we've also taken on [list additions, factually and specifically]. I've been glad to help with these, and I want to keep delivering well, but I haven't adjusted the project accordingly, and that's something I need to correct.
 
 The additions have added approximately [time or cost estimate] to the work. Going forward, I'd like to handle any changes to scope explicitly rather than absorbing them as they come up.
 
@@ -110,7 +110,7 @@ Best for: significant scope drift or situations where email might feel too forma
 
 1. **Open with the positive.** "Before I get into this, I want to say that the project is going well and I'm genuinely invested in the outcome."
 
-2. **Name what happened, factually.** "Since we started, the scope has grown to include [specific additions]. I should have flagged this sooner — that's on me too."
+2. **Name what happened, factually.** "Since we started, the scope has grown to include [specific additions]. I should have flagged this sooner. That's on me too."
 
 3. **State the impact.** "The result is that I've put in significantly more than what was originally agreed, and I need to address that going forward."
 
@@ -137,7 +137,7 @@ The best scope creep conversation is the one you never have to have. A few habit
 
 **Respond to out-of-scope requests immediately.** The longer you absorb additional work without saying anything, the harder the correction becomes.
 
-**Use a change order process.** A simple written acknowledgment — even just a short email confirmation — that additional work is being added and at what cost creates a paper trail and normalizes the practice.
+**Use a change order process.** A simple written acknowledgment (even just a short email confirmation) that additional work is being added and at what cost creates a paper trail and normalizes the practice.
 
 **AI prompt for a simple change order:**
 
@@ -147,5 +147,5 @@ Write a short change order email for additional work requested by a client. The 
 
 ---
 
-*Part of the [Pro-How Difficult Conversations Scripts](https://pro-how.com)*
+*Part of the [Pro-How AI Difficult Conversations Scripts](https://pro-how.com)*
 *Learn more about AI-assisted business systems at [pro-how.com](https://pro-how.com)*

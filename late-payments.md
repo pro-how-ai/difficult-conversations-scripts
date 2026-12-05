@@ -1,6 +1,6 @@
 # Late Payment Scripts
 
-How to follow up on overdue invoices — firmly enough to get paid, carefully enough to keep the relationship.
+How to follow up on overdue invoices: firmly enough to get paid, carefully enough to keep the relationship.
 
 ---
 
@@ -8,7 +8,7 @@ How to follow up on overdue invoices — firmly enough to get paid, carefully en
 
 Asking for money feels uncomfortable even when you've earned it. There's a fear that following up will seem desperate, or that it will damage a relationship that's otherwise going well. So the invoice sits. Days become weeks. The amount owed grows in your mind even as it stays the same on the page.
 
-Meanwhile, the client often isn't thinking about it at all. Most late payments aren't intentional. They're the result of a busy inbox, a forgotten approval process, or a simple oversight. A clear, professional follow-up almost always resolves it — and most clients are not offended by being reminded.
+Meanwhile, the client often isn't thinking about it at all. Most late payments aren't intentional. They're the result of a busy inbox, a forgotten approval process, or a simple oversight. A clear, professional follow-up almost always resolves it, and most clients are not offended by being reminded.
 
 The sequence below escalates gradually: friendly reminder first, then direct, then firm. Most situations resolve at step one or two.
 
@@ -50,11 +50,11 @@ Write a short, friendly payment reminder email that:
 
 **Template:**
 
-Subject: Invoice [#] — quick follow-up
+Subject: Invoice [#], quick follow-up
 
 Hi [Client Name],
 
-Just a quick note — Invoice [#] for [amount] was due on [date]. It may have gotten lost in the shuffle.
+Just a quick note: Invoice [#] for [amount] was due on [date]. It may have gotten lost in the shuffle.
 
 [Payment link or instructions]
 
@@ -89,7 +89,7 @@ Write a follow-up email that:
 
 **Template:**
 
-Subject: Following up: Invoice [#] — [amount] overdue
+Subject: Following up: Invoice [#], [amount] overdue
 
 Hi [Client Name],
 
@@ -117,7 +117,7 @@ An invoice is significantly overdue and two previous reminders have gone unanswe
 - Amount: [amount]
 - Original due date: [date]
 - Days overdue: [number]
-- Consequences I'm prepared to state: [pausing work / late fees / collections / legal action — only include what you'll actually do]
+- Consequences I'm prepared to state: [pausing work / late fees / collections / legal action. Only include what you'll actually do]
 
 Write a firm, professional email that:
 - States the situation plainly
@@ -131,13 +131,13 @@ Under 200 words.
 
 **Template:**
 
-Subject: Final notice: Invoice [#] — payment required by [date]
+Subject: Final notice: Invoice [#], payment required by [date]
 
 Hi [Client Name],
 
 Invoice [#] for [amount] is now [X] days past due. I've followed up twice without a response.
 
-I need payment in full by [specific date]. If I don't hear from you by then, I will [state your consequence: pause all work / apply a late fee / refer this to collections — only include what you'll actually do].
+I need payment in full by [specific date]. If I don't hear from you by then, I will [state your consequence: pause all work / apply a late fee / refer this to collections. Only include what you'll actually do].
 
 If there is a genuine issue preventing payment, please contact me directly by [date] and I will do my best to work with you.
 
@@ -149,7 +149,7 @@ If there is a genuine issue preventing payment, please contact me directly by [d
 
 ## If they request a payment plan
 
-If you agree, get it in writing — even a simple email confirmation works.
+If you agree, get it in writing, even a simple email confirmation works.
 
 **AI prompt:**
 
@@ -173,5 +173,5 @@ I [am / am not] willing to agree to this.
 
 ---
 
-*Part of the [Pro-How Difficult Conversations Scripts](https://pro-how.com)*
+*Part of the [Pro-How AI Difficult Conversations Scripts](https://pro-how.com)*
 *Learn more about AI-assisted business systems at [pro-how.com](https://pro-how.com)*
